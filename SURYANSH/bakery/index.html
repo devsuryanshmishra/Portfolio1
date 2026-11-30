@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Crumbs | Freshly Baked Happiness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">Sweet<span>Crumbs.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#menu">Our Menu</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-order" href="#menu">Order Treats</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">BAKED FRESH, EVERY DAY</p>
+        <h1>A little sweetness<br>goes a <em>long way.</em></h1>
+        <p class="hero-text">Handcrafted cakes, pastries and breads made with love and the finest ingredients.</p>
+        <div class="hero-actions"><a class="btn" href="#menu">Explore Menu <span>→</span></a><a class="text-link" href="#about">Our story</a></div>
+        <div class="hero-note"><span>★★★★★</span> Loved by our happy customers</div>
+      </div>
+      <div class="hero-art">
+        <div class="image-circle"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85" alt="Beautiful freshly baked cake"></div>
+        <div class="floating-card"><span>♡</span><div><strong>Made with love</strong><small>Fresh from our oven</small></div></div>
+        <div class="sprinkle sprinkle-one">✳</div><div class="sprinkle sprinkle-two">✦</div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div><span>✿</span><strong>Fresh ingredients</strong><small>Only the good stuff</small></div>
+      <div><span>♨</span><strong>Baked daily</strong><small>Fresh from the oven</small></div>
+      <div><span>♡</span><strong>Made with love</strong><small>Every single bite</small></div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" alt="Fresh bakery bread"></div>
+      <div class="about-copy"><p class="eyebrow">A TASTE OF HAPPINESS</p><h2>Good things take<br><em>time & butter.</em></h2><p>At Sweet Crumbs, we believe the best memories are made around good food. Our bakers prepare every treat in small batches, using quality ingredients and a whole lot of care.</p><a class="text-link" href="#menu">Discover our treats →</a></div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">FRESH FROM THE OVEN</p><h2>Our <em>favorites</em></h2></div><p>A little something for every craving.</p></div>
+      <div class="products">
+        <article class="product"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Chocolate cake"><div class="product-info"><div><h3>Chocolate Cake</h3><p>Rich, soft & chocolatey</p></div><strong>₹450</strong></div><button class="add-btn" data-item="Chocolate Cake">Add to order +</button></article>
+        <article class="product"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="Fresh croissants"><div class="product-info"><div><h3>Butter Croissant</h3><p>Flaky, buttery perfection</p></div><strong>₹90</strong></div><button class="add-btn" data-item="Butter Croissant">Add to order +</button></article>
+        <article class="product"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=80" alt="Cupcakes"><div class="product-info"><div><h3>Vanilla Cupcakes</h3><p>Light, fluffy & sweet</p></div><strong>₹120</strong></div><button class="add-btn" data-item="Vanilla Cupcakes">Add to order +</button></article>
+      </div>
+      <p class="order-status" id="orderStatus" aria-live="polite"></p>
+    </section>
+
+    <section class="cta" id="contact"><p class="eyebrow">YOUR NEXT FAVORITE BITE</p><h2>Make today a little<br><em>sweeter.</em></h2><p>Have a question or want to place a custom order?</p><a class="btn" href="mailto:hello@sweetcrumbs.example">Get in touch <span>→</span></a></section>
+  </main>
+
+  <footer><a class="logo" href="#home">Sweet<span>Crumbs.</span></a><p>Freshly baked happiness, every day.</p><small>© <span id="year"></span> Sweet Crumbs Bakery. Made with ♡</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student ID Card Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎓 SR GROUP OF INSTITUTION</h1>
+        <p>SRGI Lucknow offers advanced, industry-aligned labs focused on modern technology, including Artificial Intelligence/Machine Learning, Data Science, and Cloud Computing.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- FORM -->
+
+        <div class="form-box">
+
+            <h2>Enter Student Details</h2>
+
+            <form id="idForm">
+
+                <label>College Name</label>
+                <input type="text" id="college" placeholder="Enter College Name" required>
+
+                <label>Student Name</label>
+                <input type="text" id="name" placeholder="Enter Student Name" required>
+
+                <label>Roll Number</label>
+                <input type="text" id="roll" placeholder="Enter Roll Number" required>
+
+                <label>Course / Branch</label>
+                <input type="text" id="course" placeholder="Enter Course" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Enter Email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter Phone Number" required>
+
+                <label>Date of Birth</label>
+                <input type="date" id="dob" required>
+
+                <label>Upload Photo</label>
+                <input type="file" id="photo" accept="image/*" required>
+
+                <button type="submit" class="generate-btn">
+                    Generate ID Card
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- ID CARD -->
+
+        <div class="preview-box">
+
+            
+
+            <div class="id-card" id="idCard">
+
+                <div class="card-header">
+                    <h2 id="cardCollege"> SR GROUP OF INSTITUTION</h2>
+                    <p>STUDENT IDENTITY CARD</p>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="photo-box">
+                        <img id="cardPhoto"
+                        src="https://via.placeholder.com/120"
+                        alt="Student Photo">
+                    </div>
+
+                    <h2 id="cardName">Student Name</h2>
+
+                    <div class="details">
+
+                        <p><b>Roll No:</b> <span id="cardRoll">0000</span></p>
+
+                        <p><b>Course:</b> <span id="cardCourse">B.Tech</span></p>
+
+                        <p><b>Email:</b> <span id="cardEmail">example@gmail.com</span></p>
+
+                        <p><b>Phone:</b> <span id="cardPhone">0000000000</span></p>
+
+                        <p><b>DOB:</b> <span id="cardDob">DD-MM-YYYY</span></p>
+
+                    </div>
+
+                </div>
+
+                <div class="card-footer">
+                    <span>Authorized Signature</span>
+                    <span>2026-27</span>
+                </div>
+
+            </div>
+
+            <button class="download-btn" id="downloadBtn">
+                ⬇ Download ID Card
+            </button>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Student ID Card Generator | Designed with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

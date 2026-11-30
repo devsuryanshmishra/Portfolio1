@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        #status {
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: #facc15;
+        }
+
+        .board {
+            display: grid;
+            grid-template-columns: repeat(3, 90px);
+            gap: 10px;
+        }
+
+        .cell {
+            width: 90px;
+            height: 90px;
+            background: #334155;
+            border: none;
+            border-radius: 12px;
+            font-size: 40px;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .cell:hover {
+            background: #475569;
+            transform: scale(1.05);
+        }
+
+        button.reset {
+            margin-top: 25px;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            background: #38bdf8;
+            color: #0f172a;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button.reset:hover {
+            background: #0ea5e9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>❌ Tic Tac Toe ⭕</h1>
+
+        <p id="status">Player X's Turn</p>
+
+        <div class="board" id="board">
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+        </div>
+
+        <button class="reset" onclick="resetGame()">
+            Restart Game
+        </button>
+
+    </div>
+
+    <script>
+        const cells = document.querySelectorAll(".cell");
+        const statusText = document.getElementById("status");
+
+        let currentPlayer = "X";
+        let gameActive = true;
+
+        const winningConditions = [
+            [0, 1, 2],
+            [3, 4, 5],
+            [6, 7, 8],
+            [0, 3, 6],
+            [1, 4, 7],
+            [2, 5, 8],
+            [0, 4, 8],
+            [2, 4, 6]
+        ];
+
+        cells.forEach((cell) => {
+            cell.addEventListener("click", () => {
+
+                if (cell.textContent !== "" || !gameActive) {
+                    return;
+                }
+
+                cell.textContent = currentPlayer;
+
+                if (checkWinner()) {
+                    statusText.textContent =
+                        "🎉 Player " + currentPlayer + " Wins!";
+                    gameActive = false;
+                    return;
+                }
+
+                if ([...cells].every(c => c.textContent !== "")) {
+                    statusText.textContent = "🤝 It's a Draw!";
+                    gameActive = false;
+                    return;
+                }
+
+                currentPlayer = currentPlayer === "X" ? "O" : "X";
+
+                statusText.textContent =
+                    "Player " + currentPlayer + "'s Turn";
+            });
+        });
+
+        function checkWinner() {
+
+            return winningConditions.some(condition => {
+
+                return condition.every(index =>
+                    cells[index].textContent === currentPlayer
+                );
+
+            });
+        }
+
+        function resetGame() {
+
+            cells.forEach(cell => {
+                cell.textContent = "";
+            });
+
+            currentPlayer = "X";
+            gameActive = true;
+
+            statusText.textContent = "Player X's Turn";
+        }
+    </script>
+
+</body>
+</html>

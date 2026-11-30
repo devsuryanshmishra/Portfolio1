@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Suryansh Mishra - Student and aspiring web developer portfolio">
+    <title>Suryansh Mishra | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a class="logo" href="#home">SURYANSH <span>MISHRA.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+</header>
+
+<main>
+    <section class="home" id="home">
+        <div class="home-content">
+            <p class="welcome">HELLO! WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Suryansh Mishra</span></h1>
+            <h2>I'm a <span id="typing"></span><span class="cursor">|</span></h2>
+            <p>
+                I am a passionate student and aspiring web developer.
+                I enjoy creating modern, responsive websites and learning
+                new technologies to turn creative ideas into reality.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn">Explore Projects <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://github.com/devsuryanshmishra" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/suryansh-mishra-943022398/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:mishrasuryansh115@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <div class="profile-circle">
+                <div class="profile-inner">
+                    <i class="fas fa-code"></i>
+                    <span>SM</span>
+                    <small>LEARN · BUILD · GROW</small>
+                </div>
+            </div>
+            <span class="orbit-dot"></span>
+        </div>
+    </section>
+
+    <section class="about section" id="about">
+        <p class="section-kicker">GET TO KNOW ME</p>
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <div class="about-icon"><i class="fas fa-laptop-code"></i></div>
+            <div class="about-text">
+                <h3>Student & Aspiring Web Developer</h3>
+                <p>
+                    Hello! My name is Suryansh Mishra. I am a student
+                    interested in programming, web development and technology.
+                    I enjoy building creative projects using HTML, CSS,
+                    JavaScript and other tools.
+                </p>
+                <p>
+                    I believe in learning by doing. My goal is to improve
+                    my technical skills, solve problems and create useful
+                    digital experiences.
+                </p>
+                <a href="#contact" class="btn">Let's Connect <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills section" id="skills">
+        <p class="section-kicker">WHAT I KNOW</p>
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skill-card"><i class="fab fa-html5"></i><h3>HTML</h3><p>Web Structure</p></div>
+            <div class="skill-card"><i class="fab fa-css3-alt"></i><h3>CSS</h3><p>Web Designing</p></div>
+            <div class="skill-card"><i class="fab fa-js"></i><h3>JavaScript</h3><p>Web Interactivity</p></div>
+            <div class="skill-card"><i class="fab fa-bootstrap"></i><h3>Bootstrap</h3><p>Responsive Design</p></div>
+            <div class="skill-card"><i class="fas fa-code"></i><h3>C Programming</h3><p>Programming Basics</p></div>
+            <div class="skill-card"><i class="fas fa-diagram-project"></i><h3>DSA</h3><p>Problem Solving</p></div>
+        </div>
+    </section>
+
+    <section class="projects section" id="projects">
+        <p class="section-kicker">SOME THINGS I'VE CREATED</p>
+        <h2 class="heading">My <span>Projects</span></h2>
+        <p class="project-intro">A selection of my practice and web development projects.</p>
+
+        <div class="project-container">
+            <article class="project-card">
+                <div class="project-icon"><i class="fas fa-calculator"></i></div>
+                <span class="project-count">PROJECT 01</span>
+                <h3>Calculator</h3>
+                <p>A simple calculator website for performing basic mathematical operations with a clean interface.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <a href="Calculator/index.html" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+            </article>
+
+            <article class="project-card">
+                <div class="project-icon"><i class="fas fa-gamepad"></i></div>
+                <span class="project-count">PROJECT 02</span>
+                <h3>Tic Tac Toe Game</h3>
+                <p>An interactive two-player Tic Tac Toe game with win detection and a simple restart option.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <a href="Tic Toe Game/index.html" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+            </article>
+
+            <article class="project-card">
+                <div class="project-icon"><i class="fas fa-id-card"></i></div>
+                <span class="project-count">PROJECT 03</span>
+                <h3>ID Card Generator</h3>
+                <p>A web tool that creates a digital ID card from the personal details entered by the user.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <a href="id card generator/index.html" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+            </article>
+
+            <article class="project-card">
+                <div class="project-icon"><i class="fas fa-bread-slice"></i></div>
+                <span class="project-count">PROJECT 04</span>
+                <h3>Bakery Website</h3>
+                <p>A responsive bakery website concept featuring product sections and an attractive layout.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+                <a href="Bakery/index.html" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+            </article>
+
+            <article class="project-card">
+                <div class="project-icon"><i class="fas fa-shield-halved"></i></div>
+                <span class="project-count">PROJECT 05</span>
+                <h3>Cyber Awareness</h3>
+                <p>An informative responsive website that shares basic cyber safety and online awareness tips.</p>
+                <div class="project-tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+                <a href="cyber awareness/index.html" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+            </article>
+        </div>
+    </section>
+
+    <section class="contact section" id="contact">
+        <p class="section-kicker">LET'S TALK</p>
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <p class="contact-intro">Have a question, an idea or an opportunity? Send me a message.</p>
+
+        <div class="contact-details" style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:25px auto 35px;max-width:850px;">
+            <a href="mailto:mishrasuryansh115@gmail.com" style="display:flex;align-items:center;gap:12px;padding:16px 20px;border:1px solid rgba(255,255,255,.15);border-radius:12px;text-decoration:none;">
+                <i class="fas fa-envelope"></i><span><strong>Email</strong><br>mishrasuryansh115@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/suryansh-mishra-943022398/" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:12px;padding:16px 20px;border:1px solid rgba(255,255,255,.15);border-radius:12px;text-decoration:none;">
+                <i class="fab fa-linkedin-in"></i><span><strong>LinkedIn</strong><br>Connect with me</span>
+            </a>
+            <a href="https://github.com/devsuryanshmishra" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:12px;padding:16px 20px;border:1px solid rgba(255,255,255,.15);border-radius:12px;text-decoration:none;">
+                <i class="fab fa-github"></i><span><strong>GitHub</strong><br>devsuryanshmishra</span>
+            </a>
+        </div>
+
+
+        <form id="contactForm">
+            <div class="input-row">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+            </div>
+            <input type="text" name="subject" placeholder="Subject" required>
+            <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+            <button type="submit" class="btn">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+        <p class="form-note">You can also contact me directly at <a href="mailto:mishrasuryansh115@gmail.com">mishrasuryansh115@gmail.com</a>.</p>
+    </section>
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Suryansh Mishra | Designed with care.</p>
+    <a href="#home">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
